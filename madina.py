@@ -3,6 +3,7 @@ import streamlit as st
 st.set_page_config(
     page_title="Тамақтану калькуляторы",
     page_icon="🥗"
+st.subheader("update")
 )
 
 st.title("🥗 Тамақтану калькуляторы")
