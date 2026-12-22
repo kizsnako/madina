@@ -5,7 +5,7 @@ st.set_page_config(
     page_icon="🥗"
 )
 
-st.title("🥗 каллория")
+st.title("🥗 Tamaq каллория")
 st.write("Күнделікті тұтынған калорияңызды есептеңіз.")
 
 if "foods" not in st.session_state:
