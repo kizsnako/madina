@@ -6,7 +6,7 @@ st.set_page_config(
 )
 
 st.title("🥗 Tamaq каллория")
-st.write("Күнделікті тұтынған калорияңызды есептеңіз.")
+st.write("Kundelikti tamaq тұтынған калорияңызды есептеңіз.")
 
 if "foods" not in st.session_state:
     st.session_state.foods = []
